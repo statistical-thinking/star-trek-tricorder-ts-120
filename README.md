@@ -54,6 +54,10 @@ His expertise, precision and attention to detail made a significant contribution
 
 [Max3DFactory – Professional 3D Printing](https://max3dfactory.de/)
 
+<p>
+    <img src="images/TRICORDER.jpg" alt="TRICORDER" width="300">
+</p>
+
 ## 3. Hardware
 
 The tricorder is built around the **Waveshare RP2350-Touch-LCD-2**, a compact microcontroller board featuring an integrated touchscreen and a six-axis inertial measurement unit (IMU).

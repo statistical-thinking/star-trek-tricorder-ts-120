@@ -50,9 +50,9 @@ The modified STL files are released under the Creative Commons Attribution 4.0 I
 
 Special thanks go to **Maximilian Stiller** from **Max3DFactory**, who was responsible for the professional 3D printing of the individual components and helped achieve the realistic appearance of the finished tricorder.
 
-His expertise, precision and attention to detail made a significant contribution to bringing this project to life.
-
 [Max3DFactory – Professional 3D Printing](https://max3dfactory.de/)
+
+His expertise, precision and attention to detail made a significant contribution to bringing this project to life:
 
 <p>
     <img src="images/TRICORDER.jpg" alt="TRICORDER" width="450">

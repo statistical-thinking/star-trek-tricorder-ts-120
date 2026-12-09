@@ -14,7 +14,7 @@ The objective is to create not only a visually authentic replica, but also an in
     <img src="images/AREA.jpg" alt="AREA SCANNER" width="300">
 </p>
 
-**IMAGE 1: AREA SCANNER**
+**(1) AREA SCANNER**
 
 ## 1. 3D Model and Modified STL Files
 

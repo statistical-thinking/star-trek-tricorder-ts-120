@@ -10,12 +10,6 @@ Powered by a Waveshare RP2350 microcontroller and programmed in MicroPython, the
 
 The objective is to create not only a visually authentic replica, but also an interactive device that responds to its physical environment through integrated sensors.
 
-<p>
-    <img src="images/AREA.jpg" alt="AREA SCANNER" width="300">
-</p>
-
-**(1) AREA SCANNER**
-
 ## 1. 3D Model and Modified STL Files
 
 The physical design of this tricorder is based on the excellent original 3D model created by **UniMatrixRed**, published under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
@@ -109,6 +103,10 @@ Each tap on the touchscreen switches to the next operating mode.
 
 ### MEDICAL SCANNER
 
+<p>
+    <img src="images/MEDICAL.jpg" alt="MEDICAL SCANNER" width="300">
+</p>
+
 A simulated medical diagnostic interface inspired by the Star Trek universe.
 
 Features:
@@ -124,6 +122,10 @@ The MEDICAL SCANNER recreates the appearance of a fictional medical tricorder.
 All medical readings are simulated for entertainment purposes. No actual medical or biological measurements are performed.
 
 ### AREA SCANNER
+
+<p>
+    <img src="images/AREA.jpg" alt="AREA SCANNER" width="300">
+</p>
 
 An animated radar-style interface combining fictional environmental scanning with real sensor data.
 
@@ -144,6 +146,10 @@ The radar visualization and lifeform detection are simulated. The temperature in
 
 ### SIGNAL SCANNER
 
+<p>
+    <img src="images/SIGNAL.jpg" alt="SIGNAL SCANNER" width="300">
+</p>
+
 An oscilloscope-inspired interface that responds dynamically to physical movement.
 
 Features:
@@ -161,6 +167,10 @@ Physical movement of the tricorder directly influences the displayed waveforms a
 This mode does not detect external radio signals or electromagnetic radiation.
 
 ### MOTION SCANNER
+
+<p>
+    <img src="images/MOTION.jpg" alt="MOTION SCANNER" width="300">
+</p>
 
 A real-time visualization of the integrated accelerometer and gyroscope.
 
@@ -180,6 +190,10 @@ Movement classification is based on configurable software thresholds that distin
 The classification is intended for interactive visualization and does not constitute a safety-critical measurement.
 
 ### SYSTEM STATUS
+
+<p>
+    <img src="images/STATUS.jpg" alt="SYSTEM STATUS" width="300">
+</p>
 
 A system-monitoring interface combining a stylized tricorder schematic with battery monitoring.
 

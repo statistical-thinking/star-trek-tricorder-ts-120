@@ -64,16 +64,16 @@ The compact hardware configuration allows the electronic components to be integr
 
 ### Required components
 
-<p>
-    <img src="images/ELEKTRONIK.jpg" alt="ELEKTRONIK" width="300">
-</p>
-
 | Component | Purpose | Source |
 |---|---|---|
 | Waveshare RP2350-Touch-LCD-2 | Microcontroller, touchscreen and integrated sensors | [Waveshare](https://www.waveshare.com/wiki/RP2350-Touch-LCD-2) |
 | Push-button switch | Physical power control | [Amazon](https://www.amazon.de/dp/B0CB8D2HW3) |
 | JST cables | Electrical connections | [Amazon](https://www.amazon.de/dp/B0CNW51GCZ) |
 | Rechargeable battery | Portable power supply | [Amazon](https://www.amazon.de/dp/B0GJDBDY45) |
+
+<p>
+    <img src="images/ELEKTRONIK.jpg" alt="ELEKTRONIK" width="300">
+</p>
 
 ### Technical specifications
 

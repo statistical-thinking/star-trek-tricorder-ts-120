@@ -55,7 +55,7 @@ His expertise, precision and attention to detail made a significant contribution
 [Max3DFactory – Professional 3D Printing](https://max3dfactory.de/)
 
 <p>
-    <img src="images/TRICORDER.jpg" alt="TRICORDER" width="300">
+    <img src="images/TRICORDER.jpg" alt="TRICORDER" width="450">
 </p>
 
 ## 3. Hardware
@@ -76,7 +76,7 @@ The compact hardware configuration allows the electronic components to be integr
 | Rechargeable battery | Portable power supply | [Amazon](https://www.amazon.de/dp/B0GJDBDY45) |
 
 <p>
-    <img src="images/ELEKTRONIK.jpg" alt="ELEKTRONIK" width="300">
+    <img src="images/ELEKTRONIK.jpg" alt="ELEKTRONIK" width="450">
 </p>
 
 ### Technical specifications
@@ -112,7 +112,7 @@ Each tap on the touchscreen switches to the next operating mode.
 ### MEDICAL SCANNER
 
 <p>
-    <img src="images/MEDICAL.jpg" alt="MEDICAL SCANNER" width="300">
+    <img src="images/MEDICAL.jpg" alt="MEDICAL SCANNER" width="450">
 </p>
 
 A simulated medical diagnostic interface inspired by the Star Trek universe.
@@ -132,7 +132,7 @@ All medical readings are simulated for entertainment purposes. No actual medical
 ### AREA SCANNER
 
 <p>
-    <img src="images/AREA.jpg" alt="AREA SCANNER" width="300">
+    <img src="images/AREA.jpg" alt="AREA SCANNER" width="450">
 </p>
 
 An animated radar-style interface combining fictional environmental scanning with real sensor data.
@@ -155,7 +155,7 @@ The radar visualization and lifeform detection are simulated. The temperature in
 ### SIGNAL SCANNER
 
 <p>
-    <img src="images/SIGNAL.jpg" alt="SIGNAL SCANNER" width="300">
+    <img src="images/SIGNAL.jpg" alt="SIGNAL SCANNER" width="450">
 </p>
 
 An oscilloscope-inspired interface that responds dynamically to physical movement.
@@ -177,7 +177,7 @@ This mode does not detect external radio signals or electromagnetic radiation.
 ### MOTION SCANNER
 
 <p>
-    <img src="images/MOTION.jpg" alt="MOTION SCANNER" width="300">
+    <img src="images/MOTION.jpg" alt="MOTION SCANNER" width="450">
 </p>
 
 A real-time visualization of the integrated accelerometer and gyroscope.
@@ -200,7 +200,7 @@ The classification is intended for interactive visualization and does not consti
 ### SYSTEM STATUS
 
 <p>
-    <img src="images/STATUS.jpg" alt="SYSTEM STATUS" width="300">
+    <img src="images/STATUS.jpg" alt="SYSTEM STATUS" width="450">
 </p>
 
 A system-monitoring interface combining a stylized tricorder schematic with battery monitoring.

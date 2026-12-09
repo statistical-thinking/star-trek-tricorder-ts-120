@@ -1,5 +1,7 @@
 # Star Trek Tricorder TS-120
 
+![TRICORDER](./images/TS-120.png)
+
 ### A functional 3D-printed tricorder inspired by Star Trek: Strange New Worlds
 
 This fan-made project brings the iconic Star Trek tricorder to life by combining a highly detailed 3D-printed replica with modern microcontroller technology, real-time sensor measurements and authentic retro-style scanner animations.
@@ -437,11 +439,7 @@ Original source:
 
 ## 10. Disclaimer
 
-This is an unofficial, fan-made project inspired by Star Trek: Strange New Worlds.
-
-The tricorder is intended as an interactive replica, a technical demonstration and an educational electronics project.
-
-It is not a medical device, a calibrated scientific measurement instrument or a safety-critical monitoring system.
+This is an unofficial, fan-made project inspired by Star Trek: Strange New Worlds. The tricorder is intended as an interactive replica, a technical demonstration and an educational electronics project. It is not a medical device, a calibrated scientific measurement instrument or a safety-critical monitoring system.
 
 Star Trek and all associated names, designs and trademarks belong to their respective rights holders. This project is not affiliated with or endorsed by the official Star Trek franchise.
 

@@ -65,7 +65,7 @@ The compact hardware configuration allows the electronic components to be integr
 ### Required components
 
 <p>
-    <img src="images/HARDWARE.jpg" alt="HARDWARE" width="300">
+    <img src="images/ELEKTRONIK.jpg" alt="ELEKTRONIK" width="300">
 </p>
 
 | Component | Purpose | Source |

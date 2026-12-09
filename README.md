@@ -10,9 +10,9 @@ Powered by a Waveshare RP2350 microcontroller and programmed in MicroPython, the
 
 The objective is to create not only a visually authentic replica, but also an interactive device that responds to its physical environment through integrated sensors.
 
-![AREA](./images/AREA.jpg)
+![AREA](./images/AREA.jpg, width="200")
 
-**IMAGE OF THE AREA SCANNER**
+**IMAGE 1: AREA SCANNER**
 
 ## 1. 3D Model and Modified STL Files
 
